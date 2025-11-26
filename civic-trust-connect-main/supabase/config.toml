@@ -1,0 +1,10 @@
+project_id = "mdlemwtwmdaaddsamivu"
+
+[functions.complaint-chatbot]
+verify_jwt = false
+
+[functions.analyze-urgency]
+verify_jwt = false
+
+[functions.update-complaint-status]
+verify_jwt = true
